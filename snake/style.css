@@ -1,0 +1,6 @@
+#mycanvas{
+    background-color: #dfdbe5;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
